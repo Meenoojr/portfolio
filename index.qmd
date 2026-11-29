@@ -1,0 +1,153 @@
+
+---
+title: "Home"
+---
+
+<div class="hero-grid">
+
+<div class="hero-copy">
+
+<p class="eyebrow">CYBERSECURITY / TECHNOLOGY / INNOVATION</p>
+
+# Hamim <span class="accent">.4'ms</span>
+
+<h2 class="hero-heading">Cybersecurity Professional.</h2>
+
+<p class="hero-description">
+Exploring the intersection of cybersecurity, technology and innovation. I build practical solutions, investigate how systems work, and continuously develop my technical abilities.
+</p>
+
+<div class="hero-actions">
+
+[Explore My Work](projects.qmd){.btn .btn-primary}
+
+[Get In Touch](contacts.qmd){.btn .btn-outline-light}
+
+</div>
+
+<p class="hero-note">CURIOUS MIND. CONTINUOUS LEARNING. PRACTICAL THINKING.</p>
+
+</div>
+
+<div class="hero-visual">
+
+<div class="terminal-window">
+
+<div class="terminal-top">
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-name">hamim@portfolio:~</span>
+</div>
+
+<div class="terminal-content">
+
+<p class="terminal-muted"># Welcome to my digital space</p>
+
+<p><span class="terminal-green">user</span>@hamim:~$ whoami</p>
+
+<p class="terminal-white">Cybersecurity Professional</p>
+
+<p><span class="terminal-green">user</span>@hamim:~$ interests</p>
+
+<p class="terminal-white">[</p>
+<p class="terminal-white">  Cybersecurity,</p>
+<p class="terminal-white">  Networking,</p>
+<p class="terminal-white">  Python,</p>
+<p class="terminal-white">  Ethical Hacking</p>
+<p class="terminal-white">]</p>
+
+<p><span class="terminal-green">user</span>@hamim:~$ status</p>
+
+<p class="terminal-status">Learning. Building. Improving.</p>
+
+<p><span class="terminal-green">user</span>@hamim:~$ <span class="cursor">▋</span></p>
+
+</div>
+</div>
+
+<div class="visual-caption">
+<span class="status-indicator"></span>
+EXPLORING. BUILDING. EVOLVING.
+</div>
+
+</div>
+</div>
+
+---
+
+<div class="section-intro">
+
+<p class="eyebrow">01 / INTRODUCTION</p>
+
+# Beyond the screen.
+
+<p>
+Technology is more than writing code. It's about understanding systems, solving problems and creating solutions that matter.
+</p>
+
+</div>
+
+<div class="interest-grid">
+
+<div class="interest-card">
+<p class="card-number">01</p>
+<h3>Cybersecurity</h3>
+<p>Understanding digital threats, security principles and ways to protect systems.</p>
+</div>
+
+<div class="interest-card">
+<p class="card-number">02</p>
+<h3>Networking</h3>
+<p>Exploring network infrastructure, communication and system connectivity.</p>
+</div>
+
+<div class="interest-card">
+<p class="card-number">03</p>
+<h3>Python Development</h3>
+<p>Using programming to build practical solutions and explore automation.</p>
+</div>
+
+<div class="interest-card">
+<p class="card-number">04</p>
+<h3>Ethical Hacking</h3>
+<p>Learning authorised security testing and vulnerability assessment.</p>
+</div>
+
+</div>
+
+---
+
+<div class="featured-section">
+
+<p class="eyebrow">02 / FEATURED WORK</p>
+
+# Building practical solutions.
+
+<h3>Automatic License Plate Recognition System</h3>
+
+<p>
+A computer vision project designed to detect and recognise vehicle registration numbers from images and video, with vehicle information lookup.
+</p>
+
+<p class="tech-stack">
+PYTHON &nbsp; / &nbsp; DJANGO &nbsp; / &nbsp; OPENCV &nbsp; / &nbsp; YOLO &nbsp; / &nbsp; OCR
+</p>
+
+[Discover the project](projects.qmd){.btn .btn-primary}
+
+</div>
+
+---
+
+<div class="closing-section">
+
+<p class="eyebrow">03 / LET'S CONNECT</p>
+
+# Good things start with a conversation.
+
+<p>Interested in cybersecurity, technology or working on something meaningful? Let's connect.</p>
+
+[Contact Me](contacts.qmd){.btn .btn-primary}
+
+</div>

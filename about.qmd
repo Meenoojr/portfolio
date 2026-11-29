@@ -1,0 +1,69 @@
+
+---
+title: "About"
+---
+
+<p class="eyebrow">ABOUT ME / MY JOURNEY</p>
+
+# The person behind the technology.
+
+<p class="projects-intro">
+I'm Hamim .4'ms, a cybersecurity professional with an interest in understanding technology, exploring digital security and building practical solutions.
+</p>
+
+---
+
+## My background
+
+My journey into technology has been driven by curiosity and a desire to understand how digital systems work.
+
+I have developed an interest in cybersecurity, networking, programming and ethical hacking, while continuing to strengthen my practical technical skills.
+
+## What I focus on
+
+::: {.interest-grid}
+
+::: {.interest-card}
+<p class="card-number">01</p>
+### Cybersecurity
+
+Learning about digital security, threats, vulnerabilities and ways to protect systems.
+:::
+
+::: {.interest-card}
+<p class="card-number">02</p>
+### Networking
+
+Understanding network communication, infrastructure and connected systems.
+:::
+
+::: {.interest-card}
+<p class="card-number">03</p>
+### Programming
+
+Using Python and other technologies to explore automation and develop solutions.
+:::
+
+::: {.interest-card}
+<p class="card-number">04</p>
+### Continuous learning
+
+Building practical knowledge through experimentation, research and hands-on projects.
+:::
+
+:::
+
+---
+
+## My approach
+
+I believe technical growth comes from curiosity, consistency and practical experience.
+
+I'm focused on developing real-world skills, documenting my progress and becoming better at solving technical problems.
+
+---
+
+## Beyond technology
+
+I'm interested in personal development, discipline, learning and finding meaningful ways to use technology.
+
