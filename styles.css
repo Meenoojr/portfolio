@@ -658,3 +658,14 @@ table {
     transform: translateY(0);
   }
 }
+/* Bigger profile photo */
+.profile-photo.large {
+  width: 220px;
+  height: 220px;
+}
+
+.hero-profile {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0 2.5rem 0;
+}
