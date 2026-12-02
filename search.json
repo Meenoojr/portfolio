@@ -1,28 +1,28 @@
 [
   {
-    "objectID": "Projects.html",
-    "href": "Projects.html",
+    "objectID": "projects.html",
+    "href": "projects.html",
     "title": "Projects",
     "section": "",
     "text": "SELECTED WORK"
   },
   {
-    "objectID": "Projects.html#currently-exploring",
-    "href": "Projects.html#currently-exploring",
+    "objectID": "projects.html#whats-next",
+    "href": "projects.html#whats-next",
     "title": "Projects",
-    "section": "Currently exploring",
-    "text": "Currently exploring\nI’m actively building more projects around cybersecurity tooling, automation, and practical defensive techniques. New work will appear here as it becomes ready to share."
+    "section": "What’s next",
+    "text": "What’s next\nMore projects focused on defensive security tooling, automation, and practical system analysis are currently in progress and will be added here as they mature."
   },
   {
-    "objectID": "Contacts.html",
-    "href": "Contacts.html",
+    "objectID": "contacts.html",
+    "href": "contacts.html",
     "title": "Contact",
     "section": "",
     "text": "GET IN TOUCH"
   },
   {
-    "objectID": "Contacts.html#a-quick-note",
-    "href": "Contacts.html#a-quick-note",
+    "objectID": "contacts.html#a-quick-note",
+    "href": "contacts.html#a-quick-note",
     "title": "Contact",
     "section": "A quick note",
     "text": "A quick note\nI check messages regularly and will respond when I can. Feel free to reach out if you’d like to discuss a project, idea or learning opportunity."
@@ -32,7 +32,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "ABOUT ME / MY JOURNEY"
+    "text": "&lt;p class=\"eyebrow\"&gt;ABOUT ME / MY JOURNEY&lt;/p&gt;\n# The person behind the technology.\nABOUT ME / MY JOURNEY"
   },
   {
     "objectID": "about.html#my-background",
