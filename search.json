@@ -67,6 +67,6 @@
     "href": "index.html",
     "title": "Home",
     "section": "",
-    "text": "CYBERSECURITY / TECHNOLOGY / INNOVATION\n\n# Hamim .4’ms\n## Cybersecurity Professional.\n\n\n\n\n\n\nExploring the intersection of cybersecurity, technology and innovation. I build practical solutions, investigate how systems work, and continuously develop my technical abilities.\n\n\nExplore My Work\nGet In Touch\n\n\nCURIOUS MIND. CONTINUOUS LEARNING. PRACTICAL THINKING."
+    "text": "&lt;p class=\"eyebrow\"&gt;CYBERSECURITY / TECHNOLOGY / INNOVATION&lt;/p&gt;\n\n# Hamim .4'ms\n\n## Cybersecurity Professional.\n\n&lt;p class=\"hero-description\"&gt;\nExploring the intersection of cybersecurity, technology and innovation. I build practical solutions, investigate how systems work, and continuously develop my technical abilities.\n&lt;/p&gt;\n\n&lt;div class=\"hero-actions\"&gt;\n[Explore My Work](projects.html){.btn .btn-primary}\n[Get In Touch](contacts.html){.btn .btn-outline-light}\n&lt;/div&gt;\n\n&lt;p class=\"hero-note\"&gt;CURIOUS MIND. CONTINUOUS LEARNING. PRACTICAL THINKING.&lt;/p&gt;\n\n\n&lt;img src=\"profile.png\" alt=\"Hamim\" class=\"profile-photo large\"&gt;\n\n\n\n\n\n   hamim@portfolio:~\n\n\n\n# Welcome to my digital space\n\n\nuser@hamim:~$ whoami\n\n\nCybersecurity Professional\n\n\nuser@hamim:~$ interests\n\n\n[]\n\n\nuser@hamim:~$ status\n\n\nLearning. Building. Improving.\n\n\nuser@hamim:~$ ▋\n\n\n\n\n EXPLORING. BUILDING. EVOLVING."
   }
 ]
