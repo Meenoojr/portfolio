@@ -1,0 +1,69 @@
+
+---
+title: "Projects"
+---
+
+<p class="eyebrow">MY WORK / SELECTED PROJECTS</p>
+
+# Things I've been building.
+
+<p class="projects-intro">
+A collection of technical projects, experiments and practical solutions developed through learning and hands-on work.
+</p>
+
+---
+
+::: {.project-card}
+
+<p class="project-label">01 / COMPUTER VISION & CYBERSECURITY</p>
+
+# Automatic License Plate Recognition System
+
+An automated system designed to detect and recognise vehicle registration numbers from images and video footage.
+
+The system combines computer vision and optical character recognition to extract plate numbers and check vehicle registration information.
+
+**Technologies**
+
+`Python` `Django` `OpenCV` `YOLO` `EasyOCR` `Tesseract` `SQLite`
+
+**Key components**
+
+- Vehicle number plate detection.
+- Optical character recognition.
+- Vehicle registration lookup.
+- Database integration.
+- Video and image processing.
+
+<p class="project-status">ACADEMIC PROJECT</p>
+
+:::
+
+::: {.project-card}
+
+<p class="project-label">02 / WEB DEVELOPMENT</p>
+
+# Personal Cybersecurity Portfolio
+
+A personal website built with Quarto to present my technical interests, projects and professional development.
+
+**Technologies**
+
+`Quarto` `Markdown` `HTML` `CSS` `Git` `GitHub`
+
+**Key components**
+
+- Responsive website design.
+- Custom styling and visual identity.
+- Project presentation.
+- Version control and deployment learning.
+
+<p class="project-status">IN DEVELOPMENT</p>
+
+:::
+
+---
+
+## More projects coming.
+
+I'm continuously learning, experimenting and developing practical technical skills. This page will grow as I complete more projects.
